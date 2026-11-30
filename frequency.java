@@ -80,4 +80,4 @@ public class frequency{
         int freq=4;
         System.out.println(freq(no,freq));
     }
-}
+}}
