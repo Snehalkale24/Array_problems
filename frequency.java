@@ -81,3 +81,4 @@ public class frequency{
         System.out.println(freq(no,freq));
     }
 }
+}
