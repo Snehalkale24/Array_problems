@@ -63,5 +63,17 @@
 
 import java.util.*;
 public class Frequency{
-    public 
+    public static int Frequency(int arr[],int freq)
+    {
+        int count=0;
+        for(int i=0;i<arr.length;i++)
+        {
+            if(arr[i]==freq)
+            {
+                count++;
+            }
+        }
+        return count;
+    }
+    
 }
