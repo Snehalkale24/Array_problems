@@ -60,25 +60,3 @@
 // 	}
 // }
 
-import java.util.*;
-public class frequency{
-    public static int freq(int no[],int freq)
-    {
-        int count=0;
-        for(int i=0;i<no.length;i++)
-        {
-            if(no[i]==freq)
-            {
-                count++;
-            }
-        }
-        return count;
-    }
-    public static void main(String args[])
-    {
-        int no[]={1,2,3,4,4,2};
-        int freq=4;
-        System.out.println(freq(no,freq));
-    }
-}
-
